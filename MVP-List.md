@@ -42,3 +42,6 @@
 
 ## 3. Search Notebooks
 * Users can search through their notes
+
+## 4. Find within notes
+* Users can find and replace items within note
