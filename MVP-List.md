@@ -26,6 +26,12 @@
 * Users can put multiple tags on multiple notes
 
 ## 6. Production README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of both challenges faced and the way the team solved them
 
 # Bonus
 ## 1. Notebook covers
