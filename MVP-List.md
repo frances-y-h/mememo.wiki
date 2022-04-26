@@ -22,12 +22,17 @@
 * Users can either create new notes from notebook, or if they create notes from anywhere else (user home page shortcut), notes will be created in "First Notebook"
 
 ## 5. Tags
-Users can create, rename, select color (default gray), and delete tags
-Users can put multiple tags on multiple notes
+* Users can create, rename, select color (default gray), and delete tags
+* Users can put multiple tags on multiple notes
+
+## 6. Production README
 
 # Bonus
 ## 1. Notebook covers
-Users can customize their notebook cover from a list of covers
+* Users can customize their notebook cover from a list of covers
 
 ## 2. Favorites - shortcut
-Users can set shortcuts to their notes
+* Users can set shortcuts to their notes from navBar
+
+## 3. Search Notebooks
+* Users can search through their notes
