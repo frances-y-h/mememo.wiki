@@ -45,3 +45,9 @@
 
 ## 4. Find within notes
 * Users can find and replace items within note
+
+## 5. Drag and Drop functions for notes
+
+## 6. Fancy text editing functions and list functions
+
+## 7. Upload images
