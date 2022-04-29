@@ -17,7 +17,7 @@
 
 ## 4. Notes
 * A note always belongs to one notebook
-* Users can create, rename, and delete their notes
+* Users can create, rename, and delete their notes. Delete notes will appear in trash can. Can bulk delete in trash can or delete one by one.
 * Users can move their notes to different notebooks
 * Users can either create new notes from notebook, or if they create notes from anywhere else (user home page shortcut), notes will be created in "First Notebook"
 
@@ -48,8 +48,6 @@
 
 ## 5. Drag and Drop functions for notes
 
-## 6. Fancy text editing functions and list functions w
+## 6. Fancy text editing functions and list functions
 
 ## 7. Upload images
-
-## 8. Trash can - instead of deleting notes from the server, notes will be placed in trash can and be deleted after 30 days.
