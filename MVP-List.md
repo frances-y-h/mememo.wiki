@@ -48,6 +48,8 @@
 
 ## 5. Drag and Drop functions for notes
 
-## 6. Fancy text editing functions and list functions
+## 6. Fancy text editing functions and list functions w
 
 ## 7. Upload images
+
+## 8. Trash can - instead of deleting notes from the server, notes will be placed in trash can and be deleted after 30 days.
