@@ -1,1 +1,1 @@
-Welcome to the memeo wiki!
+Welcome to the mememo wiki!
