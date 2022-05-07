@@ -1,4 +1,5 @@
-<img width="709" alt="Screen Shot 2022-04-29 at 9 29 09 AM" src="https://user-images.githubusercontent.com/97005157/165985634-29e6dcd1-2ae3-4068-a738-e7ad4680d0ef.png">
+
+<img width="787" alt="Screen Shot 2022-05-06 at 6 26 18 PM" src="https://user-images.githubusercontent.com/97005157/167232504-44eab3a0-9c4f-4e7a-b872-03c7b14bf156.png">
 
 ```
 table Users {
@@ -8,6 +9,7 @@ table Users {
   name varcharacter(100) [not null]
   avatarUrl text
   scratchPad text
+  favorite array
 }
 ```
 ```
@@ -45,15 +47,4 @@ table JoinNoteTags {
 }
 Ref: "Notes"."id" < "JoinNoteTags"."noteId"
 Ref: "Tags"."id" < "JoinNoteTags"."tagId"
-```
-```
-// Bonus
-table Favorites {
-  id serial
-  userId integer
-  num integer
-  noteId integer
-}
-Ref: "Users"."id" < "Favorites"."userId"
-Ref: "Notes"."id" < "Favorites"."noteId"
 ```
